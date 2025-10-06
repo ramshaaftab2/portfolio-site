@@ -1,0 +1,61 @@
+/* main.css – customized */
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('https://fonts.gstatic.com/s/poppins/v20/pxiEyp8kv8JHgFVrJJLmv1pVF9e.woff2')
+    format('woff2');
+}
+
+body {
+  font-family: 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background-color: #fafbfc;
+  color: #222;
+  font-weight: 400;
+  line-height: 1.7;
+  letter-spacing: -0.01em;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1 {
+  font-weight: 700;
+  font-size: 2.25rem;
+  color: #1a202c;
+  letter-spacing: -0.03em;
+}
+
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 600;
+  color: #2d3748;
+}
+
+a {
+  color: #0074de;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #005bb5;
+}
+
+.nav-line .nav-link {
+  color: #4a5568;
+  font-weight: 500;
+}
+
+.prose a {
+  color: #3182ce;
+}
+
+details summary {
+  cursor: pointer;
+  font-weight: 500;
+}
